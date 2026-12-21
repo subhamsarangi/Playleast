@@ -1,4 +1,6 @@
-# Playleast: Youtube playlist analyzer
+# Playleast/tube_stats
+## Youtube playlist analyzer
+### Works wth [gostudy youtube playlist tracker](https://gostudy.pythonanywhere.com/track/playlists/)
 
 ## Setup locally
 - Install python 
