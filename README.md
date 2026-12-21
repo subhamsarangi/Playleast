@@ -18,7 +18,7 @@
 - Add Test user which will be used in the OAuth Consent Screen here: https://console.cloud.google.com/auth/audience
 
 ## Run it
-`python main.py`
+`uv run python main.py`
 
 ## Usage
 <img src="homepage1.png" width="600">

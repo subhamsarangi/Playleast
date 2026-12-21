@@ -2,12 +2,15 @@
 import os
 import time
 import datetime
+from dotenv import load_dotenv
 import requests
 import asyncio
 import threading
 from typing import List, Dict, Optional
 from database import SyncTask, get_session, init_db
 from sqlalchemy.orm import Session
+
+load_dotenv()  # Load environment variables from .env file
 
 # Global variable to track current sync task
 current_sync_task_id = None

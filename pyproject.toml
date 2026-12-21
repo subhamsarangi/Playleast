@@ -1,26 +1,21 @@
-[tool.poetry]
+[project]
 name = "tube-stats"
 version = "0.1.0"
 description = ""
-authors = ["subhamsarangi <subhamsarangi2016@gmail.com>"]
+authors = [{ name = "subhamsarangi", email = "subhamsarangi2016@gmail.com" }]
 readme = "README.md"
-
-[tool.poetry.dependencies]
-python = "^3.12"
-google-api-python-client = "^2.169.0"
-google-auth-oauthlib = "^1.2.2"
-google-auth-httplib2 = "^0.2.0"
-pandas = "^2.2.3"
-isodate = "^0.7.2"
-fastapi = "^0.115.12"
-uvicorn = "^0.34.2"
-jinja2 = "^3.1.6"
-python-multipart = "^0.0.20"
-sqlalchemy = "^2.0.40"
-requests = "^2.32.3"
-python-dotenv = "^1.1.0"
-
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "google-api-python-client>=2.169.0,<3",
+    "google-auth-oauthlib>=1.2.2,<2",
+    "google-auth-httplib2>=0.2.0,<0.3",
+    "pandas>=2.2.3,<3",
+    "isodate>=0.7.2,<0.8",
+    "fastapi>=0.115.12,<0.116",
+    "uvicorn>=0.34.2,<0.35",
+    "jinja2>=3.1.6,<4",
+    "python-multipart>=0.0.20,<0.0.21",
+    "sqlalchemy>=2.0.40,<3",
+    "requests>=2.32.3,<3",
+    "python-dotenv>=1.1.0,<2",
+]
